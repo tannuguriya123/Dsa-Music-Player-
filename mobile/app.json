@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "DSA Music Player",
+    "slug": "dsa-music-player",
+    "version": "1.0.0",
+    "scheme": "dsamusicplayer",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dsamusic.player",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "audio"
+        ]
+      }
+    },
+    "android": {
+      "package": "com.dsamusic.player",
+      "adaptiveIcon": {
+        "backgroundColor": "#51722A",
+        "foregroundImage": "./assets/logo.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": true
+        }
+      ]
+    ],
+    "web": {
+      "favicon": "./assets/logo.png"
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "bc41c1d5-c646-4491-9bfe-49659abb0644"
+      }
+    }
+  }
+}

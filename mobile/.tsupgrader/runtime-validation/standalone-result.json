@@ -1,0 +1,27 @@
+{
+  "planHash": "efad0c5308690b5217c5b455973543c705444fa60e4a260e5cd914d40d763e3a",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-11-30T08:36:06.0301507Z",
+  "retryCount": 0,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": false,
+    "setupDurationMs": 4429,
+    "setupFailureOutput": "setup step 0 \u0027npm\u0027 failed (exit=1, timedOut=False)\r\nnpm error code EUSAGE\r\nnpm error\r\nnpm error \u0060npm ci\u0060 can only install packages when your package.json and package-lock.json or npm-shrinkwrap.json are in sync. Please update your lock file with \u0060npm install\u0060 before continuing.\r\nnpm error\r\nnpm error Missing: react-native-gesture-handler@3.5.0 from lock file\r\nnpm error Missing: react-native-reanimated@4.8.0 from lock file\r\nnpm error Missing: react-native-worklets@0.14.0 from lock file\r\nnpm error Missing: @react-native/metro-config@0.88.1 from lock file\r\nnpm error Missing: @react-native/metro-babel-transformer@0.88.1 from lock file\r\nnpm error Missing: @react-native/babel-preset@0.88.1 from lock file\r\nnpm error Missing: flow-parser@0.327.0 from lock file\r\nnpm error Missing: @babel/plugin-transform-react-jsx-self@7.29.7 from lock file\r\nnpm error Missing: @babel/plugin-transform-react-jsx-source@7.29.7 from lock file\r\nnpm error Missing: @babel/plugin-transform-regenerator@7.29.16 from lock file\r\nnpm error Missing: flow-parser@0.327.0 from lock file\r\nnpm error Missing: @types/react-test-renderer@19.3.1 from lock file\r\nnpm error Missing: react-native-is-edge-to-edge@1.3.1 from lock file\r\nnpm error Missing: @babel/plugin-transform-arrow-functions@7.29.7 from lock file\r\nnpm error Missing: @babel/plugin-transform-shorthand-properties@7.29.7 from lock file\r\nnpm error Missing: @babel/plugin-transform-template-literals@7.29.7 from lock file\r\nnpm error Missing: flow-estree@0.327.0 from lock file\r\nnpm error Missing: flow-estree@0.327.0 from lock file\r\nnpm error\r\nnpm error Clean install a project\r\nnpm error\r\nnpm error Usage:\r\nnpm error npm ci\r\nnpm error\r\nnpm error Options:\r\nnpm error [--install-strategy \u003Choisted|nested|shallow|linked\u003E] [--legacy-bundling]\r\nnpm error [--global-style] [--omit \u003Cdev|optional|peer\u003E [--omit \u003Cdev|optional|peer\u003E ...]]\r\nnpm error [--include \u003Cprod|dev|optional|peer\u003E [--include \u003Cprod|dev|optional|peer\u003E ...]]\r\nnpm error [--strict-peer-deps] [--foreground-scripts] [--ignore-scripts]\r\nnpm error [--allow-directory \u003Call|none|root\u003E] [--allow-file \u003Call|none|root\u003E]\r\nnpm error [--allow-git \u003Call|none|root\u003E] [--allow-remote \u003Call|none|root\u003E]\r\nnpm error [--allow-scripts \u003Cpackage-list\u003E [--allow-scripts \u003Cpackage-list\u003E ...]]\r\nnpm error [--strict-allow-scripts] [--dangerously-allow-all-scripts] [--no-audit]\r\nnpm error [--no-bin-links] [--no-fund] [--dry-run]\r\nnpm error [-w|--workspace \u003Cworkspace-name\u003E [-w|--workspace \u003Cworkspace-name\u003E ...]]\r\nnpm error [--workspaces] [--include-workspace-root] [--install-links]\r\nnpm error\r\nnpm error   --install-strategy\r\nnpm error     Sets the strategy for installing packages in node_modules.\r\nnpm error\r\nnpm error   --legacy-bundling\r\nnpm error     Instead of hoisting package installs in \u0060node_modules\u0060, install packages\r\nnpm error\r\nnpm error   --global-style\r\nnpm error     Only install direct dependencies in the top level \u0060node_modules\u0060,\r\nnpm error\r\nnpm error   --omit\r\nnpm error     Dependency types to omit from the installation tree on disk.\r\nnpm error\r\nnpm error   --include\r\nnpm error     Option that allows for defining which types of dependencies to install.\r\nnpm error\r\nnpm error   --strict-peer-deps\r\nnpm error     If set to \u0060true\u0060, and \u0060--legacy-peer-deps\u0060 is not set, then _any_\r\nnpm error\r\nnpm error   --foreground-scripts\r\nnpm error     Run all build scripts (ie, \u0060preinstall\u0060, \u0060install\u0060, and\r\nnpm error\r\nnpm error   --ignore-scripts\r\nnpm error     If true, npm does not run scripts specified in package.json files.\r\nnpm error\r\nnpm error   --allow-directory\r\nnpm error     Limits the ability for npm to install dependencies from directories.\r\nnpm error\r\nnpm error   --allow-file\r\nnpm error     Limits the ability for npm to install dependencies from tarball files.\r\nnpm error\r\nnpm error   --allow-git\r\nnpm error     Limits the ability for npm to fetch dependencies from git references.\r\nnpm error\r\nnpm error   --allow-remote\r\nnpm error     Limits the ability for npm to fetch dependencies from urls.\r\nnpm error\r\nnpm error   --allow-scripts\r\nnpm error     Comma-separated list of packages whose install-time lifecycle scripts\r\nnpm error\r\nnpm error   --strict-all\n\u2026[truncated]",
+    "assertions": [],
+    "executions": [
+      {
+        "source": "setup[0]",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "ci"
+        ],
+        "cwd": "C:\\Users\\Golu\\OneDrive\\Desktop\\Music_player\\dsa-music-player\\mobile",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      }
+    ]
+  }
+}
