@@ -11,6 +11,9 @@
     "preview": {
       "distribution": "internal"
     },
+    "internal": {
+      "extends": "preview"
+    },
     "production": {
       "autoIncrement": true
     }

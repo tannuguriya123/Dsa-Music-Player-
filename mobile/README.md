@@ -14,6 +14,8 @@ After changing native app configuration or adding native Expo modules, create a 
 
 The backend must be publicly reachable over HTTPS before building a shareable APK.
 
+For an internal Android test build, run `npx eas-cli build --profile internal --platform android` from `mobile`. The `internal` profile extends `preview` and uses internal distribution.
+
 1. Connect the project to Render and create a Blueprint from the root `render.yaml`.
 2. In the Render service settings, set `MONGODB_URI` to a production MongoDB Atlas connection string. Never put this value in the repository or mobile app.
    If you use Google sign-in, also set the backend `GOOGLE_CLIENT_ID` in Render to the web OAuth client ID.
